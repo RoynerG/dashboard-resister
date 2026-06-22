@@ -1,0 +1,1003 @@
+{
+  "meta": {
+    "title": "Dashboard de Indicadores RESITER",
+    "version": 1,
+    "createdFrom": "INDICADORES RESITER.xlsx",
+    "updatedAt": "2026-06-20T00:00:00.000Z"
+  },
+  "months": [
+    {
+      "id": 1,
+      "name": "Enero",
+      "short": "ENE"
+    },
+    {
+      "id": 2,
+      "name": "Febrero",
+      "short": "FEB"
+    },
+    {
+      "id": 3,
+      "name": "Marzo",
+      "short": "MAR"
+    },
+    {
+      "id": 4,
+      "name": "Abril",
+      "short": "ABR"
+    },
+    {
+      "id": 5,
+      "name": "Mayo",
+      "short": "MAY"
+    },
+    {
+      "id": 6,
+      "name": "Junio",
+      "short": "JUN"
+    },
+    {
+      "id": 7,
+      "name": "Julio",
+      "short": "JUL"
+    },
+    {
+      "id": 8,
+      "name": "Agosto",
+      "short": "AGO"
+    },
+    {
+      "id": 9,
+      "name": "Septiembre",
+      "short": "SEP"
+    },
+    {
+      "id": 10,
+      "name": "Octubre",
+      "short": "OCT"
+    },
+    {
+      "id": 11,
+      "name": "Noviembre",
+      "short": "NOV"
+    },
+    {
+      "id": 12,
+      "name": "Diciembre",
+      "short": "DIC"
+    }
+  ],
+  "years": [
+    2026
+  ],
+  "indicators": [
+    {
+      "id": "IN-01",
+      "number": 1,
+      "name": "Cobertura de capacitación",
+      "objective": "Mide qué porcentaje del público objetivo recibió capacitación.",
+      "formula": "Número de empleados capacitados / total de empleados objetivo × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-02",
+      "number": 2,
+      "name": "Índice de alineación formación - necesidad",
+      "objective": "Mide si los cursos están cubriendo las necesidades detectadas.",
+      "formula": "Número de necesidades cubiertas con cursos / total de necesidades identificadas × 100",
+      "frequency": "TRIMESTRAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-03",
+      "number": 3,
+      "name": "Índice de capacitación en liderazgo",
+      "objective": "Mide el índice de los diferentes cursos de liderazgo.",
+      "formula": "Número de líderes capacitados / total de líderes × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-04",
+      "number": 4,
+      "name": "Eficiencia del plan de formación 2026",
+      "objective": "Mide la relación entre los cursos ejecutados sobre los planificados.",
+      "formula": "Cursos ejecutados / cursos planificados × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-05",
+      "number": 5,
+      "name": "Rotación general",
+      "objective": "Mide el porcentaje total de colaboradores que se desvinculan de la organización durante un período determinado.",
+      "formula": "Número de retiros en el período / promedio total de empleados × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-06",
+      "number": 6,
+      "name": "Rotación por unidad",
+      "objective": "Mide el porcentaje de rotación presentado en cada unidad o área de la organización.",
+      "formula": "Número de retiros de la unidad / promedio de empleados de la unidad × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-07",
+      "number": 7,
+      "name": "Rotación voluntaria",
+      "objective": "Mide el porcentaje de colaboradores que se desvinculan por decisión propia.",
+      "formula": "Número de retiros voluntarios / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-08",
+      "number": 8,
+      "name": "Rotación por terminación con justa causa",
+      "objective": "Mide el porcentaje de colaboradores desvinculados por terminación con justa causa.",
+      "formula": "Número de retiros con justa causa / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-09",
+      "number": 9,
+      "name": "Rotación por terminación sin justa causa",
+      "objective": "Mide el porcentaje de colaboradores desvinculados por terminación sin justa causa.",
+      "formula": "Número de retiros sin justa causa / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-10",
+      "number": 10,
+      "name": "Rotación por cargo",
+      "objective": "Mide los niveles de rotación asociados a cada cargo dentro de la organización.",
+      "formula": "Número de retiros del cargo / promedio de empleados del cargo × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-11",
+      "number": 11,
+      "name": "Ejecución de costos de personal por CeCo",
+      "objective": "Medir el nivel de ejecución de los costos de personal frente al presupuesto mensual asignado por centro de costos.",
+      "formula": "Ejecución mensual por CeCo / Presupuesto mensual por CeCo × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    }
+  ],
+  "entries": {
+    "2026": {
+      "IN-01": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-02": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-03": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-04": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-05": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-06": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-07": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-08": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-09": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-10": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      },
+      "IN-11": {
+        "1": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "2": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "3": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "4": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "5": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "6": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "7": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "8": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "9": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "10": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "11": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        },
+        "12": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "notes": ""
+        }
+      }
+    }
+  }
+}

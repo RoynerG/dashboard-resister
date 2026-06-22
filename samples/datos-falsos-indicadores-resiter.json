@@ -1,0 +1,1004 @@
+{
+  "meta": {
+    "title": "Dashboard de Indicadores RESITER",
+    "version": 1,
+    "createdFrom": "INDICADORES RESITER.xlsx",
+    "updatedAt": "2026-06-21T01:13:05Z",
+    "sampleData": true
+  },
+  "months": [
+    {
+      "id": 1,
+      "name": "Enero",
+      "short": "ENE"
+    },
+    {
+      "id": 2,
+      "name": "Febrero",
+      "short": "FEB"
+    },
+    {
+      "id": 3,
+      "name": "Marzo",
+      "short": "MAR"
+    },
+    {
+      "id": 4,
+      "name": "Abril",
+      "short": "ABR"
+    },
+    {
+      "id": 5,
+      "name": "Mayo",
+      "short": "MAY"
+    },
+    {
+      "id": 6,
+      "name": "Junio",
+      "short": "JUN"
+    },
+    {
+      "id": 7,
+      "name": "Julio",
+      "short": "JUL"
+    },
+    {
+      "id": 8,
+      "name": "Agosto",
+      "short": "AGO"
+    },
+    {
+      "id": 9,
+      "name": "Septiembre",
+      "short": "SEP"
+    },
+    {
+      "id": 10,
+      "name": "Octubre",
+      "short": "OCT"
+    },
+    {
+      "id": 11,
+      "name": "Noviembre",
+      "short": "NOV"
+    },
+    {
+      "id": 12,
+      "name": "Diciembre",
+      "short": "DIC"
+    }
+  ],
+  "years": [
+    2026
+  ],
+  "indicators": [
+    {
+      "id": "IN-01",
+      "number": 1,
+      "name": "Cobertura de capacitación",
+      "objective": "Mide qué porcentaje del público objetivo recibió capacitación.",
+      "formula": "Número de empleados capacitados / total de empleados objetivo × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-02",
+      "number": 2,
+      "name": "Índice de alineación formación - necesidad",
+      "objective": "Mide si los cursos están cubriendo las necesidades detectadas.",
+      "formula": "Número de necesidades cubiertas con cursos / total de necesidades identificadas × 100",
+      "frequency": "TRIMESTRAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-03",
+      "number": 3,
+      "name": "Índice de capacitación en liderazgo",
+      "objective": "Mide el índice de los diferentes cursos de liderazgo.",
+      "formula": "Número de líderes capacitados / total de líderes × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-04",
+      "number": 4,
+      "name": "Eficiencia del plan de formación 2026",
+      "objective": "Mide la relación entre los cursos ejecutados sobre los planificados.",
+      "formula": "Cursos ejecutados / cursos planificados × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    },
+    {
+      "id": "IN-05",
+      "number": 5,
+      "name": "Rotación general",
+      "objective": "Mide el porcentaje total de colaboradores que se desvinculan de la organización durante un período determinado.",
+      "formula": "Número de retiros en el período / promedio total de empleados × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-06",
+      "number": 6,
+      "name": "Rotación por unidad",
+      "objective": "Mide el porcentaje de rotación presentado en cada unidad o área de la organización.",
+      "formula": "Número de retiros de la unidad / promedio de empleados de la unidad × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-07",
+      "number": 7,
+      "name": "Rotación voluntaria",
+      "objective": "Mide el porcentaje de colaboradores que se desvinculan por decisión propia.",
+      "formula": "Número de retiros voluntarios / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-08",
+      "number": 8,
+      "name": "Rotación por terminación con justa causa",
+      "objective": "Mide el porcentaje de colaboradores desvinculados por terminación con justa causa.",
+      "formula": "Número de retiros con justa causa / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-09",
+      "number": 9,
+      "name": "Rotación por terminación sin justa causa",
+      "objective": "Mide el porcentaje de colaboradores desvinculados por terminación sin justa causa.",
+      "formula": "Número de retiros sin justa causa / total de retiros × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-10",
+      "number": 10,
+      "name": "Rotación por cargo",
+      "objective": "Mide los niveles de rotación asociados a cada cargo dentro de la organización.",
+      "formula": "Número de retiros del cargo / promedio de empleados del cargo × 100",
+      "frequency": "MENSUAL",
+      "target": 0,
+      "unit": "%"
+    },
+    {
+      "id": "IN-11",
+      "number": 11,
+      "name": "Ejecución de costos de personal por CeCo",
+      "objective": "Medir el nivel de ejecución de los costos de personal frente al presupuesto mensual asignado por centro de costos.",
+      "formula": "Ejecución mensual por CeCo / Presupuesto mensual por CeCo × 100",
+      "frequency": "MENSUAL",
+      "target": 100,
+      "unit": "%"
+    }
+  ],
+  "entries": {
+    "2026": {
+      "IN-01": {
+        "1": {
+          "value": 71.11,
+          "numerator": 32,
+          "denominator": 45,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "2": {
+          "value": 64.0,
+          "numerator": 32,
+          "denominator": 50,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "3": {
+          "value": 68.89,
+          "numerator": 31,
+          "denominator": 45,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "4": {
+          "value": 96.67,
+          "numerator": 29,
+          "denominator": 30,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "5": {
+          "value": 93.33,
+          "numerator": 42,
+          "denominator": 45,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "6": {
+          "value": 84.0,
+          "numerator": 42,
+          "denominator": 50,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "7": {
+          "value": 76.67,
+          "numerator": 23,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "8": {
+          "value": 88.89,
+          "numerator": 40,
+          "denominator": 45,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "9": {
+          "value": 100.0,
+          "numerator": 25,
+          "denominator": 25,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "10": {
+          "value": 88.0,
+          "numerator": 22,
+          "denominator": 25,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "11": {
+          "value": 97.78,
+          "numerator": 44,
+          "denominator": 45,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "12": {
+          "value": 67.5,
+          "numerator": 27,
+          "denominator": 40,
+          "notes": "Información simulada para alimentar el mes."
+        }
+      },
+      "IN-02": {
+        "1": {
+          "value": 82.22,
+          "numerator": 37,
+          "denominator": 45,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "2": {
+          "value": 93.33,
+          "numerator": 42,
+          "denominator": 45,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "3": {
+          "value": 80.0,
+          "numerator": 36,
+          "denominator": 45,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "4": {
+          "value": 72.5,
+          "numerator": 29,
+          "denominator": 40,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "5": {
+          "value": 77.14,
+          "numerator": 27,
+          "denominator": 35,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "6": {
+          "value": 83.33,
+          "numerator": 25,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "7": {
+          "value": 80.0,
+          "numerator": 16,
+          "denominator": 20,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "8": {
+          "value": 82.5,
+          "numerator": 33,
+          "denominator": 40,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "9": {
+          "value": 71.43,
+          "numerator": 25,
+          "denominator": 35,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "10": {
+          "value": 86.67,
+          "numerator": 26,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "11": {
+          "value": 80.0,
+          "numerator": 20,
+          "denominator": 25,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "12": {
+          "value": 100.0,
+          "numerator": 45,
+          "denominator": 45,
+          "notes": "Información simulada para alimentar el mes."
+        }
+      },
+      "IN-03": {
+        "1": {
+          "value": 72.0,
+          "numerator": 18,
+          "denominator": 25,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "2": {
+          "value": 70.0,
+          "numerator": 21,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "3": {
+          "value": 80.0,
+          "numerator": 16,
+          "denominator": 20,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "4": {
+          "value": 63.33,
+          "numerator": 19,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "5": {
+          "value": 96.0,
+          "numerator": 24,
+          "denominator": 25,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "6": {
+          "value": 62.86,
+          "numerator": 22,
+          "denominator": 35,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "7": {
+          "value": 70.0,
+          "numerator": 14,
+          "denominator": 20,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "8": {
+          "value": 76.0,
+          "numerator": 19,
+          "denominator": 25,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "9": {
+          "value": 90.0,
+          "numerator": 45,
+          "denominator": 50,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "10": {
+          "value": 68.0,
+          "numerator": 34,
+          "denominator": 50,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "11": {
+          "value": 65.0,
+          "numerator": 13,
+          "denominator": 20,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "12": {
+          "value": 73.33,
+          "numerator": 22,
+          "denominator": 30,
+          "notes": "Prueba de carga masiva desde Excel."
+        }
+      },
+      "IN-04": {
+        "1": {
+          "value": 70.0,
+          "numerator": 14,
+          "denominator": 20,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "2": {
+          "value": 84.0,
+          "numerator": 42,
+          "denominator": 50,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "3": {
+          "value": 74.29,
+          "numerator": 26,
+          "denominator": 35,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "4": {
+          "value": 66.0,
+          "numerator": 33,
+          "denominator": 50,
+          "notes": "Información simulada para alimentar el mes."
+        },
+        "5": {
+          "value": 65.0,
+          "numerator": 13,
+          "denominator": 20,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "6": {
+          "value": 82.22,
+          "numerator": 37,
+          "denominator": 45,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "7": {
+          "value": 100.0,
+          "numerator": 35,
+          "denominator": 35,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "8": {
+          "value": 63.33,
+          "numerator": 19,
+          "denominator": 30,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "9": {
+          "value": 70.0,
+          "numerator": 14,
+          "denominator": 20,
+          "notes": "Prueba de carga masiva desde Excel."
+        },
+        "10": {
+          "value": 98.0,
+          "numerator": 49,
+          "denominator": 50,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "11": {
+          "value": 63.33,
+          "numerator": 19,
+          "denominator": 30,
+          "notes": "Dato falso para pruebas de importación."
+        },
+        "12": {
+          "value": 86.67,
+          "numerator": 39,
+          "denominator": 45,
+          "notes": "Dato falso para pruebas de importación."
+        }
+      },
+      "IN-05": {
+        "1": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 55,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "2": {
+          "value": 6.25,
+          "numerator": 3,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "3": {
+          "value": 3.33,
+          "numerator": 2,
+          "denominator": 60,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "4": {
+          "value": 3.64,
+          "numerator": 2,
+          "denominator": 55,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "5": {
+          "value": 10.0,
+          "numerator": 5,
+          "denominator": 50,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "6": {
+          "value": 8.0,
+          "numerator": 4,
+          "denominator": 50,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "7": {
+          "value": 1.72,
+          "numerator": 1,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "8": {
+          "value": 1.72,
+          "numerator": 1,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "9": {
+          "value": 3.64,
+          "numerator": 2,
+          "denominator": 55,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "10": {
+          "value": 10.42,
+          "numerator": 5,
+          "denominator": 48,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "11": {
+          "value": 5.17,
+          "numerator": 3,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "12": {
+          "value": 5.77,
+          "numerator": 3,
+          "denominator": 52,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        }
+      },
+      "IN-06": {
+        "1": {
+          "value": 2.08,
+          "numerator": 1,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "2": {
+          "value": 3.85,
+          "numerator": 2,
+          "denominator": 52,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "3": {
+          "value": 3.85,
+          "numerator": 2,
+          "denominator": 52,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "4": {
+          "value": 8.0,
+          "numerator": 4,
+          "denominator": 50,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "5": {
+          "value": 5.0,
+          "numerator": 3,
+          "denominator": 60,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "6": {
+          "value": 3.33,
+          "numerator": 2,
+          "denominator": 60,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "7": {
+          "value": 5.0,
+          "numerator": 3,
+          "denominator": 60,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "8": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 50,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "9": {
+          "value": 5.45,
+          "numerator": 3,
+          "denominator": 55,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "10": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "11": {
+          "value": 1.72,
+          "numerator": 1,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "12": {
+          "value": 8.33,
+          "numerator": 5,
+          "denominator": 60,
+          "notes": "Dato simulado para validar carga mensual."
+        }
+      },
+      "IN-07": {
+        "1": {
+          "value": 6.9,
+          "numerator": 4,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "2": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 52,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "3": {
+          "value": 3.33,
+          "numerator": 2,
+          "denominator": 60,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "4": {
+          "value": 1.92,
+          "numerator": 1,
+          "denominator": 52,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "5": {
+          "value": 6.25,
+          "numerator": 3,
+          "denominator": 48,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "6": {
+          "value": 6.9,
+          "numerator": 4,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "7": {
+          "value": 4.0,
+          "numerator": 2,
+          "denominator": 50,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "8": {
+          "value": 8.33,
+          "numerator": 5,
+          "denominator": 60,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "9": {
+          "value": 10.42,
+          "numerator": 5,
+          "denominator": 48,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "10": {
+          "value": 6.0,
+          "numerator": 3,
+          "denominator": 50,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "11": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "12": {
+          "value": 3.64,
+          "numerator": 2,
+          "denominator": 55,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        }
+      },
+      "IN-08": {
+        "1": {
+          "value": 1.72,
+          "numerator": 1,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "2": {
+          "value": 7.27,
+          "numerator": 4,
+          "denominator": 55,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "3": {
+          "value": 8.33,
+          "numerator": 5,
+          "denominator": 60,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "4": {
+          "value": 5.45,
+          "numerator": 3,
+          "denominator": 55,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "5": {
+          "value": 5.17,
+          "numerator": 3,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "6": {
+          "value": 4.0,
+          "numerator": 2,
+          "denominator": 50,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "7": {
+          "value": 5.17,
+          "numerator": 3,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "8": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 50,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "9": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 60,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "10": {
+          "value": 1.82,
+          "numerator": 1,
+          "denominator": 55,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "11": {
+          "value": 8.33,
+          "numerator": 4,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "12": {
+          "value": 6.25,
+          "numerator": 3,
+          "denominator": 48,
+          "notes": "Registro falso generado para probar el dashboard."
+        }
+      },
+      "IN-09": {
+        "1": {
+          "value": 8.33,
+          "numerator": 5,
+          "denominator": 60,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "2": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 55,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "3": {
+          "value": 8.62,
+          "numerator": 5,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "4": {
+          "value": 1.82,
+          "numerator": 1,
+          "denominator": 55,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "5": {
+          "value": 7.69,
+          "numerator": 4,
+          "denominator": 52,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "6": {
+          "value": 6.9,
+          "numerator": 4,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "7": {
+          "value": 8.62,
+          "numerator": 5,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "8": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 52,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "9": {
+          "value": 9.09,
+          "numerator": 5,
+          "denominator": 55,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "10": {
+          "value": 2.08,
+          "numerator": 1,
+          "denominator": 48,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "11": {
+          "value": 1.67,
+          "numerator": 1,
+          "denominator": 60,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "12": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        }
+      },
+      "IN-10": {
+        "1": {
+          "value": 1.82,
+          "numerator": 1,
+          "denominator": 55,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "2": {
+          "value": 9.62,
+          "numerator": 5,
+          "denominator": 52,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "3": {
+          "value": 8.62,
+          "numerator": 5,
+          "denominator": 58,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "4": {
+          "value": 2.0,
+          "numerator": 1,
+          "denominator": 50,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "5": {
+          "value": 8.33,
+          "numerator": 5,
+          "denominator": 60,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "6": {
+          "value": 3.45,
+          "numerator": 2,
+          "denominator": 58,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "7": {
+          "value": 10.0,
+          "numerator": 5,
+          "denominator": 50,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "8": {
+          "value": 4.0,
+          "numerator": 2,
+          "denominator": 50,
+          "notes": "Registro falso generado para probar el dashboard."
+        },
+        "9": {
+          "value": 2.08,
+          "numerator": 1,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "10": {
+          "value": 6.25,
+          "numerator": 3,
+          "denominator": 48,
+          "notes": "Dato simulado para validar carga mensual."
+        },
+        "11": {
+          "value": 8.33,
+          "numerator": 4,
+          "denominator": 48,
+          "notes": "Dato de prueba. Se mantiene dentro del rango esperado."
+        },
+        "12": {
+          "value": 1.72,
+          "numerator": 1,
+          "denominator": 58,
+          "notes": "Registro falso generado para probar el dashboard."
+        }
+      },
+      "IN-11": {
+        "1": {
+          "value": 89.23,
+          "numerator": 93694606,
+          "denominator": 105000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "2": {
+          "value": 97.01,
+          "numerator": 92160597,
+          "denominator": 95000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "3": {
+          "value": 94.02,
+          "numerator": 84616888,
+          "denominator": 90000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "4": {
+          "value": 96.01,
+          "numerator": 100814080,
+          "denominator": 105000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "5": {
+          "value": 101.52,
+          "numerator": 106598963,
+          "denominator": 105000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "6": {
+          "value": 84.91,
+          "numerator": 72172276,
+          "denominator": 85000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "7": {
+          "value": 107.87,
+          "numerator": 107873883,
+          "denominator": 100000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "8": {
+          "value": 87.57,
+          "numerator": 87570156,
+          "denominator": 100000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "9": {
+          "value": 95.94,
+          "numerator": 86349086,
+          "denominator": 90000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "10": {
+          "value": 89.42,
+          "numerator": 89416479,
+          "denominator": 100000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "11": {
+          "value": 97.46,
+          "numerator": 102330372,
+          "denominator": 105000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        },
+        "12": {
+          "value": 85.44,
+          "numerator": 81171677,
+          "denominator": 95000000,
+          "notes": "Dato de prueba de ejecución presupuestal."
+        }
+      }
+    }
+  }
+}
