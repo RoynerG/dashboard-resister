@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard Indicadores RESITER</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section id="loginView" class="login-card">
+        <div class="brand-mark">R</div>
+        <p class="eyebrow">Panel protegido</p>
+        <h1>Indicadores RESITER</h1>
+        <p class="muted">Ingresa la contraseña administrativa para consultar y alimentar el dashboard.</p>
+        <form id="loginForm" class="stacked-form">
+          <label for="password">Contraseña</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Escribe la contraseña" />
+          <button class="primary-button" type="submit">Entrar al panel</button>
+          <p id="loginMessage" class="form-message" role="status"></p>
+        </form>
+      </section>
+
+      <section id="appView" class="app hidden" aria-live="polite">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Dashboard</p>
+            <h1 id="dashboardTitle">Indicadores RESITER</h1>
+            <p id="lastUpdated" class="muted"></p>
+          </div>
+          <div class="topbar-actions">
+            <label class="ghost-button file-button" for="excelFile">Importar Excel</label>
+            <input id="excelFile" type="file" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden />
+            <button id="clearDataBtn" class="danger-button" type="button">Limpiar datos</button>
+            <button id="logoutBtn" class="danger-button" type="button">Cerrar sesión</button>
+          </div>
+        </header>
+
+        <section class="filters-card">
+          <div class="field-group">
+            <label for="yearSelect">Año</label>
+            <select id="yearSelect"></select>
+          </div>
+          <div class="field-group">
+            <label for="monthSelect">Mes</label>
+            <select id="monthSelect"></select>
+          </div>
+          <button id="addYearBtn" class="secondary-button" type="button">Agregar año siguiente</button>
+          <button id="saveBtn" class="primary-button" type="button">Guardar cambios</button>
+          <p id="saveMessage" class="form-message" role="status"></p>
+        </section>
+
+        <section class="kpi-grid" id="kpiGrid"></section>
+
+        <section class="grid-two">
+          <article class="panel-card">
+            <div class="panel-heading">
+              <h2>Cumplimiento por indicador</h2>
+              <p class="muted" id="barChartCaption"></p>
+            </div>
+            <canvas id="monthChart" height="240" aria-label="Gráfico de barras de cumplimiento mensual"></canvas>
+            <div id="barTooltip" class="chart-tooltip hidden"></div>
+          </article>
+          <article class="panel-card">
+            <div class="panel-heading">
+              <h2>Promedio mensual del año</h2>
+              <p class="muted">Promedio calculado sobre indicadores con dato registrado.</p>
+            </div>
+            <canvas id="yearChart" height="240" aria-label="Gráfico de línea del promedio anual"></canvas>
+            <div id="lineTooltip" class="chart-tooltip hidden"></div>
+          </article>
+        </section>
+
+        <section class="grid-two edit-grid">
+          <article class="panel-card">
+            <div class="panel-heading">
+              <h2>Alimentar indicador</h2>
+              <p class="muted">Puedes ingresar directamente el porcentaje o usar numerador y denominador para calcularlo.</p>
+            </div>
+            <form id="entryForm" class="entry-form">
+              <div class="field-group full">
+                <label for="indicatorSelect">Indicador</label>
+                <select id="indicatorSelect"></select>
+              </div>
+              <div class="field-group">
+                <label for="valueInput">% cumplimiento</label>
+                <input id="valueInput" type="number" min="0" step="0.01" placeholder="Ej. 85" />
+              </div>
+              <div class="field-group">
+                <label for="numeratorInput">Numerador</label>
+                <input id="numeratorInput" type="number" min="0" step="0.01" placeholder="Opcional" />
+              </div>
+              <div class="field-group">
+                <label for="denominatorInput">Denominador</label>
+                <input id="denominatorInput" type="number" min="0" step="0.01" placeholder="Opcional" />
+              </div>
+              <div class="field-group full">
+                <label for="notesInput">Observación</label>
+                <textarea id="notesInput" rows="3" placeholder="Comentario breve del resultado"></textarea>
+              </div>
+              <button class="primary-button" type="submit">Aplicar al mes seleccionado</button>
+            </form>
+          </article>
+
+          <article class="panel-card">
+            <div class="panel-heading">
+              <h2>Agregar indicador</h2>
+              <p class="muted">Úsalo solo si nace un nuevo indicador para futuros años.</p>
+            </div>
+            <form id="indicatorForm" class="entry-form">
+              <div class="field-group full">
+                <label for="newIndicatorName">Nombre</label>
+                <input id="newIndicatorName" type="text" placeholder="Nombre del indicador" />
+              </div>
+              <div class="field-group full">
+                <label for="newIndicatorObjective">Objetivo</label>
+                <textarea id="newIndicatorObjective" rows="2" placeholder="Qué mide el indicador"></textarea>
+              </div>
+              <div class="field-group full">
+                <label for="newIndicatorFormula">Fórmula</label>
+                <input id="newIndicatorFormula" type="text" placeholder="Numerador / Denominador × 100" />
+              </div>
+              <div class="field-group">
+                <label for="newIndicatorFrequency">Frecuencia</label>
+                <select id="newIndicatorFrequency">
+                  <option value="MENSUAL">Mensual</option>
+                  <option value="TRIMESTRAL">Trimestral</option>
+                  <option value="SEMESTRAL">Semestral</option>
+                  <option value="ANUAL">Anual</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="newIndicatorTarget">Meta</label>
+                <input id="newIndicatorTarget" type="number" step="0.01" value="100" />
+              </div>
+              <button class="secondary-button" type="submit">Crear indicador</button>
+            </form>
+          </article>
+        </section>
+
+        <section class="panel-card table-card">
+          <div class="panel-heading">
+            <h2>Detalle del mes</h2>
+            <p class="muted">Haz clic en una fila para editarla en el formulario.</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>No.</th>
+                  <th>Indicador</th>
+                  <th>Frecuencia</th>
+                  <th>Fórmula</th>
+                  <th>%</th>
+                  <th>Numerador</th>
+                  <th>Denominador</th>
+                  <th>Observación</th>
+                </tr>
+              </thead>
+              <tbody id="detailTable"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="xlsx.full.min.js"></script>
+    <script src="/assets/app.js" type="module"></script>
+  </body>
+</html>
